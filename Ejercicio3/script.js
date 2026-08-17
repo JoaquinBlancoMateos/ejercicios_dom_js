@@ -1,6 +1,3 @@
-// =============================================================================
-// EJERCICIO 3: Eventos, Creación de Componentes e Interacción
-// =============================================================================
 
 // -----------------------------------------------------------------------------
 // 1.1 Basándote en el array siguiente, crea una lista ul > li dinámicamente
@@ -75,9 +72,15 @@ countriesData.forEach(item => {
   const title = document.createElement('h4');
   title.textContent = item.title;
 
+// =============================================================================
+// EJERCICIO 3: Eventos, Creación de Componentes e Interacción
+// =============================================================================
+
+document.addEventListener('DOMContentLoaded', () => {
   const image = document.createElement('img');
   image.src = item.imgUrl;
   image.alt = item.title;
+  image.loading = 'lazy';
 
   // --- Punto 1.6: Botón para eliminar ESTE div específico ---
   const deleteThisBtn = document.createElement('button');
@@ -94,7 +97,7 @@ countriesData.forEach(item => {
   cardsContainer.appendChild(cardDiv);
 });
 
-document.body.appendChild(cardsContainer);
+  document.body.appendChild(cardsContainer);
 
 
 // -----------------------------------------------------------------------------
@@ -114,5 +117,7 @@ deleteLastBtn.addEventListener('click', () => {
   }
 });
 
-// Insertamos el botón global antes de las tarjetas
-cardsContainer.before(deleteLastBtn);
+  // Insertamos el botón global antes de las tarjetas
+  cardsContainer.before(deleteLastBtn);
+
+});

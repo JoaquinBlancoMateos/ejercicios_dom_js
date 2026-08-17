@@ -2,6 +2,8 @@
 // EJERCICIO 2: Creación, Modificación y Eliminación en el DOM
 // =============================================================================
 
+document.addEventListener('DOMContentLoaded', () => {
+
 // 2.1 Inserta dinámicamente un div vacío en el body
 const emptyDiv = document.createElement('div');
 document.body.appendChild(emptyDiv);
@@ -88,4 +90,6 @@ insertHereDivs.forEach(div => {
   const insideP = document.createElement('p');
   insideP.textContent = 'Voy dentro!';
   div.appendChild(insideP);
+});
+
 });
